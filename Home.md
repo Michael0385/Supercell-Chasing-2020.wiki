@@ -8,4 +8,4 @@ Devs: Michael, Xenofaro15, TryhardDude, Rhapidfyre
 
 Copyright © Michael
 
-www.SCchasing.com
+https://sites.google.com/view/wwwscchasingcom/home
